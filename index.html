@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ea">
+  <meta name="description" content="三岁喵和 Agent 一起做的小作品。从平等院、采尔马特和椎名町的三个可漫游场景开始。">
+  <title>三岁喵的游乐场</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="wordmark" lang="en">Three Years Cat</p>
+      <h1>三岁喵的游乐场<span aria-hidden="true">.</span></h1>
+      <p class="intro">和 Agent 一起，把脑子里好玩的东西做出来。</p>
+    </header>
+    <section aria-labelledby="scenes">
+      <div class="section-heading">
+        <h2 id="scenes">用代码搭出来的地方</h2>
+        <a href="#film">看 24 秒短片 <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="gallery">
+        <a class="scene lead" href="./scenes/byodoin/">
+          <img src="./scenes/byodoin/preview.jpg" alt="凤凰堂与朱红色翼廊倒映在阿字池里">
+          <div class="caption"><small>日本 · 宇治</small><h3>平等院凤凰堂</h3><p>在池畔等一次天亮，也可以换个季节再来。</p></div>
+        </a>
+        <a class="scene" href="./scenes/zermatt/">
+          <img src="./scenes/zermatt/preview.jpg" alt="马特洪峰下的积雪山坡与采尔马特镇">
+          <div class="caption"><small>瑞士 · 采尔马特</small><h3>马特洪峰下</h3><p>从镇上的屋顶，望向雪线以上的山尖。</p></div>
+        </a>
+        <a class="scene" href="./scenes/shiinamachi/">
+          <img src="./scenes/shiinamachi/preview.jpg" alt="椎名町站北口夜色里的鱼波酒场">
+          <div class="caption"><small>日本 · 东京</small><h3>鱼波酒场</h3><p>沿天桥走进雨后的椎名町，在招牌下停一会儿。</p></div>
+        </a>
+      </div>
+    </section>
+    <section id="film" aria-labelledby="film-heading">
+      <div class="section-heading"><h2 id="film-heading">三个地方，一支短片</h2><span>24 秒 · 无声</span></div>
+      <video controls playsinline preload="none" poster="./media/film-cover.jpg" aria-label="平等院、采尔马特和鱼波酒场的场景短片">
+        <source src="./media/three-scenes.mp4" type="video/mp4">
+        <a href="./media/three-scenes.mp4">观看 MP4 短片</a>
+      </video>
+    </section>
+    <footer><span lang="en">Three Years Cat</span><a href="https://github.com/summicron352-tech/three-years-cat-playground">GitHub 仓库 ↗</a></footer>
+  </main>
+</body>
+</html>
